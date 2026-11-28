@@ -4,10 +4,10 @@ React + TypeScript frontend and Playwright end-to-end test suite for the 5×5 au
 
 ## Project Links & Documentation
 
-- **Frontend Repository (`wms-ui`):** `<your-github-ui-repo-url>`
-- **Backend Repository (`wms-api`):** `<your-github-api-repo-url>` (see the backend [API README](<your-github-api-repo-url>#readme) for Django setup details)
-- **Hosted UI URL:** `<your-hosted-ui-url>`
-- **Hosted API URL:** `<your-hosted-api-url>`
+- **Frontend Repository (`wms-ui`):** `https://github.com/KtsSoftwares/IITB_Assignment_wms-ui`
+- **Backend Repository (`wms-api`):** `https://github.com/KtsSoftwares/IITB_Assignment_wms-api` (see the backend [API README](https://github.com/KtsSoftwares/IITB_Assignment_wms-api#readme) for Django setup details)
+- **Hosted UI URL:** Not Hosted
+- **Hosted API URL:** Not Hosted
 - **Architecture & Engineering Decisions:** [DESIGN.md](./DESIGN.md)
 - **AI Workflow & Verification Log:** [AI_USAGE.md](./AI_USAGE.md)
 
