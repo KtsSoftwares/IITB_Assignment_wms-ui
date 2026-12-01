@@ -557,3 +557,202 @@ body {
   height: 100%;
   background: #16a34a;
 }
+
+@media (max-width: 768px) {
+  .topbar {
+    padding: 0.65rem 0.85rem;
+    gap: 0.5rem;
+  }
+
+  .brand {
+    font-size: 1.05rem;
+  }
+
+  .user-bar {
+    margin-left: auto;
+    gap: 0.4rem;
+  }
+
+  .user-chip {
+    font-size: 0.75rem;
+    padding: 0.25rem 0.5rem;
+    max-width: 130px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  /* Full-width horizontally scrollable pill strip on row 2 */
+  .nav-tabs {
+    order: 3;
+    width: 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-top: 0.45rem;
+    border-top: 1px solid #e2e8f0;
+    gap: 0.35rem;
+  }
+
+  .nav-tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .nav-tab {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    font-size: 0.82rem;
+    padding: 0.45rem 0.75rem;
+    background: #f8fafc;
+    border-color: #e2e8f0;
+  }
+
+  .nav-tab.active {
+    background: #eff6ff;
+    border-color: #93c5fd;
+  }
+}
+
+@media (max-width: 768px) {
+  .table-responsive {
+    overflow-x: visible;
+  }
+
+  .data-table thead {
+    display: none;
+  }
+
+  .data-table,
+  .data-table tbody,
+  .data-table tr,
+  .data-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .data-table tr {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.65rem 0.75rem;
+    margin-bottom: 0.75rem;
+    background: #f8fafc;
+  }
+
+  .data-table td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.45rem 0;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: right;
+    min-width: 0;
+  }
+
+  /* Allow long usernames, barcodes, and timestamps to wrap cleanly */
+  .data-table td > * {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  .data-table td:last-child {
+    border-bottom: none;
+    padding-bottom: 0.1rem;
+  }
+
+  .data-table td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    font-size: 0.8rem;
+    color: var(--muted);
+    text-align: left;
+    flex-shrink: 0;
+  }
+
+  /* Give Actions full width without a left label squeezing the buttons */
+  .data-table td[data-label="Actions"] {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .data-table td[data-label="Actions"]::before {
+    display: none;
+  }
+
+  .data-table td[data-label="Actions"] .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* Keep empty-state row centered without a pseudo-label */
+  .data-table td[colspan] {
+    display: block;
+    text-align: center;
+  }
+
+  .data-table td[colspan]::before {
+    content: none;
+  }
+
+  .main-content {
+    padding: 0.85rem;
+  }
+
+  .card {
+    padding: 0.95rem;
+  }
+
+  .section-header h2,
+  .page-section > h2 {
+    font-size: 1.25rem;
+  }
+
+  .card h3 {
+    font-size: 1.05rem;
+  }
+
+  .kpi-value {
+    font-size: 1.35rem;
+  }
+
+  .data-table td {
+    font-size: 0.85rem;
+  }
+
+  /* Keep form inputs at 16px on mobile to prevent iOS auto-zoom on focus */
+  .form-field input,
+  .form-field select,
+  .inline-form input,
+  .inline-form select {
+    font-size: 16px;
+  }
+
+  /* Stack 2-column modal rows on narrow phones */
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .data-table select {
+    font-size: 0.85rem;
+    padding: 0.35rem 0.55rem;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    background: #fff;
+  }
+
+  .data-table td.action-cell {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .data-table td.action-cell::before {
+    display: none;
+  }
+
+  .data-table td.action-cell .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

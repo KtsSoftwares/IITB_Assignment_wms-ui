@@ -143,12 +143,13 @@ export const UserAdminPanel: React.FC<{ currentUserId: number }> = ({ currentUse
                         <tbody>
                             {users.map(u => (
                                 <tr key={u.id}>
-                                    <td><strong>{u.username}</strong></td>
-                                    <td>
+                                    <td data-label="Username"><strong>{u.username}</strong></td>
+                                    <td data-label="Role">
                                         <select
                                             aria-label={`Role for ${u.username}`}
                                             value={u.role}
-                                            onChange={e => handleRoleChange(u.id, e.target.value as UserRole)} >
+                                            onChange={(e) => handleRoleChange(u.id, e.target.value as UserRole)}
+                                        >
                                             <option value="TECHNICIAN">TECHNICIAN</option>
                                             <option value="AUDITOR">AUDITOR</option>
                                             <option value="ADMIN">ADMIN</option>

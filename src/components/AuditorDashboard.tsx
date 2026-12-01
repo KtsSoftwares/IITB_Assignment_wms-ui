@@ -106,13 +106,13 @@ export const AuditorDashboard: React.FC = () => {
                             ) : (
                                 occupied_locations.map(loc => (
                                     <tr key={loc.code}>
-                                        <td><strong>{loc.code}</strong></td>
-                                        <td>{loc.pallet?.pallet_number}</td>
-                                        <td><code>{loc.pallet?.barcode}</code></td>
-                                        <td>{loc.pallet?.item_name}</td>
-                                        <td>{loc.pallet?.quantity}</td>
-                                        <td>{loc.pallet?.loaded_by_username || 'System'}</td>
-                                        <td>{loc.pallet ? new Date(loc.pallet.loaded_at).toLocaleString() : '-'}</td>
+                                        <td data-label="Slot"><strong>{loc.code}</strong></td>
+                                        <td data-label="Pallet #">{loc.pallet?.pallet_number}</td>
+                                        <td data-label="Barcode"><code>{loc.pallet?.barcode}</code></td>
+                                        <td data-label="Item Name">{loc.pallet?.item_name}</td>
+                                        <td data-label="Qty">{loc.pallet?.quantity}</td>
+                                        <td data-label="Loaded By">{loc.pallet?.loaded_by_username || 'System'}</td>
+                                        <td data-label="Loaded At">{loc.pallet ? new Date(loc.pallet.loaded_at).toLocaleString() : '-'}</td>
                                     </tr>
                                 ))
                             )}
