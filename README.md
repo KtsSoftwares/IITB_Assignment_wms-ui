@@ -6,8 +6,8 @@ React + TypeScript frontend and Playwright end-to-end test suite for the 5×5 au
 
 - **Frontend Repository (`wms-ui`):** `https://github.com/KtsSoftwares/IITB_Assignment_wms-ui`
 - **Backend Repository (`wms-api`):** `https://github.com/KtsSoftwares/IITB_Assignment_wms-api` (see the backend [API README](https://github.com/KtsSoftwares/IITB_Assignment_wms-api#readme) for Django setup details)
-- **Hosted UI URL:** Not Hosted
-- **Hosted API URL:** Not Hosted
+- **Hosted UI URL:** `https://iitb-assignment-wms-ui.vercel.app`
+- **Hosted API URL:** `https://iitb-assignment-wms-api.onrender.com/`
 - **Architecture & Engineering Decisions:** [DESIGN.md](./DESIGN.md)
 - **AI Workflow & Verification Log:** [AI_USAGE.md](./AI_USAGE.md)
 
